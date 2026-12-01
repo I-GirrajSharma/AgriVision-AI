@@ -1,0 +1,260 @@
+{
+  "generated_at": "2026-11-08T19:27:25+00:00",
+  "source": "PlantVillage (Kaggle: emmarex/plantdisease)",
+  "dataset_dir": "C:\\Users\\aashu\\Desktop\\pbl\\crop disese\\AgriVision_AI\\dataset\\raw",
+  "files_scanned": 41276,
+  "corrupted_images": 0,
+  "duplicates_removed": 20652,
+  "label_conflicts_removed": 0,
+  "non_image_files_skipped": 2,
+  "total_images": 20624,
+  "num_classes": 15,
+  "num_crops": 3,
+  "crops": [
+    "Bell Pepper",
+    "Potato",
+    "Tomato"
+  ],
+  "num_healthy_classes": 3,
+  "num_diseased_classes": 12,
+  "healthy_images": 3215,
+  "diseased_images": 17409,
+  "crop_image_counts": {
+    "Bell Pepper": 2475,
+    "Potato": 2152,
+    "Tomato": 15997
+  },
+  "classes": [
+    {
+      "class_name": "Pepper__bell___Bacterial_spot",
+      "crop": "Bell Pepper",
+      "disease": "Bacterial spot",
+      "is_healthy": false,
+      "display_name": "Bell Pepper — Bacterial spot",
+      "image_count": 997
+    },
+    {
+      "class_name": "Pepper__bell___healthy",
+      "crop": "Bell Pepper",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "display_name": "Bell Pepper — Healthy",
+      "image_count": 1478
+    },
+    {
+      "class_name": "Potato___Early_blight",
+      "crop": "Potato",
+      "disease": "Early blight",
+      "is_healthy": false,
+      "display_name": "Potato — Early blight",
+      "image_count": 1000
+    },
+    {
+      "class_name": "Potato___Late_blight",
+      "crop": "Potato",
+      "disease": "Late blight",
+      "is_healthy": false,
+      "display_name": "Potato — Late blight",
+      "image_count": 1000
+    },
+    {
+      "class_name": "Potato___healthy",
+      "crop": "Potato",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "display_name": "Potato — Healthy",
+      "image_count": 152
+    },
+    {
+      "class_name": "Tomato_Bacterial_spot",
+      "crop": "Tomato",
+      "disease": "Bacterial spot",
+      "is_healthy": false,
+      "display_name": "Tomato — Bacterial spot",
+      "image_count": 2127
+    },
+    {
+      "class_name": "Tomato_Early_blight",
+      "crop": "Tomato",
+      "disease": "Early blight",
+      "is_healthy": false,
+      "display_name": "Tomato — Early blight",
+      "image_count": 1000
+    },
+    {
+      "class_name": "Tomato_Late_blight",
+      "crop": "Tomato",
+      "disease": "Late blight",
+      "is_healthy": false,
+      "display_name": "Tomato — Late blight",
+      "image_count": 1901
+    },
+    {
+      "class_name": "Tomato_Leaf_Mold",
+      "crop": "Tomato",
+      "disease": "Leaf Mold",
+      "is_healthy": false,
+      "display_name": "Tomato — Leaf Mold",
+      "image_count": 952
+    },
+    {
+      "class_name": "Tomato_Septoria_leaf_spot",
+      "crop": "Tomato",
+      "disease": "Septoria leaf spot",
+      "is_healthy": false,
+      "display_name": "Tomato — Septoria leaf spot",
+      "image_count": 1771
+    },
+    {
+      "class_name": "Tomato_Spider_mites_Two_spotted_spider_mite",
+      "crop": "Tomato",
+      "disease": "Spider mites Two spotted spider mite",
+      "is_healthy": false,
+      "display_name": "Tomato — Spider mites Two spotted spider mite",
+      "image_count": 1676
+    },
+    {
+      "class_name": "Tomato__Target_Spot",
+      "crop": "Tomato",
+      "disease": "Target Spot",
+      "is_healthy": false,
+      "display_name": "Tomato — Target Spot",
+      "image_count": 1404
+    },
+    {
+      "class_name": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+      "crop": "Tomato",
+      "disease": "Yellow Leaf Curl Virus",
+      "is_healthy": false,
+      "display_name": "Tomato — Yellow Leaf Curl Virus",
+      "image_count": 3208
+    },
+    {
+      "class_name": "Tomato__Tomato_mosaic_virus",
+      "crop": "Tomato",
+      "disease": "Mosaic virus",
+      "is_healthy": false,
+      "display_name": "Tomato — Mosaic virus",
+      "image_count": 373
+    },
+    {
+      "class_name": "Tomato_healthy",
+      "crop": "Tomato",
+      "disease": "Healthy",
+      "is_healthy": true,
+      "display_name": "Tomato — Healthy",
+      "image_count": 1585
+    }
+  ],
+  "imbalance": {
+    "largest_class": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+    "largest_count": 3208,
+    "smallest_class": "Potato___healthy",
+    "smallest_count": 152,
+    "imbalance_ratio": 21.11,
+    "mean_images_per_class": 1374.9,
+    "minority_classes": [
+      "Potato___healthy",
+      "Tomato__Tomato_mosaic_virus"
+    ]
+  },
+  "image_sizes": {
+    "most_common": "256x256",
+    "distinct_sizes": 1,
+    "top_sizes": {
+      "256x256": 20624
+    }
+  },
+  "split": {
+    "seed": 42,
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "max_images_per_class": null,
+    "counts": {
+      "train": 14436,
+      "val": 3094,
+      "test": 3094
+    },
+    "per_class": {
+      "Pepper__bell___Bacterial_spot": {
+        "train": 698,
+        "val": 150,
+        "test": 149
+      },
+      "Pepper__bell___healthy": {
+        "train": 1034,
+        "val": 222,
+        "test": 222
+      },
+      "Potato___Early_blight": {
+        "train": 700,
+        "val": 150,
+        "test": 150
+      },
+      "Potato___Late_blight": {
+        "train": 700,
+        "val": 150,
+        "test": 150
+      },
+      "Potato___healthy": {
+        "train": 106,
+        "val": 23,
+        "test": 23
+      },
+      "Tomato_Bacterial_spot": {
+        "train": 1489,
+        "val": 319,
+        "test": 319
+      },
+      "Tomato_Early_blight": {
+        "train": 700,
+        "val": 150,
+        "test": 150
+      },
+      "Tomato_Late_blight": {
+        "train": 1331,
+        "val": 285,
+        "test": 285
+      },
+      "Tomato_Leaf_Mold": {
+        "train": 666,
+        "val": 143,
+        "test": 143
+      },
+      "Tomato_Septoria_leaf_spot": {
+        "train": 1239,
+        "val": 266,
+        "test": 266
+      },
+      "Tomato_Spider_mites_Two_spotted_spider_mite": {
+        "train": 1174,
+        "val": 251,
+        "test": 251
+      },
+      "Tomato__Target_Spot": {
+        "train": 983,
+        "val": 210,
+        "test": 211
+      },
+      "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+        "train": 2246,
+        "val": 481,
+        "test": 481
+      },
+      "Tomato__Tomato_mosaic_virus": {
+        "train": 261,
+        "val": 56,
+        "test": 56
+      },
+      "Tomato_healthy": {
+        "train": 1109,
+        "val": 238,
+        "test": 238
+      }
+    },
+    "leakage_check": "passed"
+  }
+}

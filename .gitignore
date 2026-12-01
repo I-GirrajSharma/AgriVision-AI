@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+
+# --- Dataset (large, download separately) ---
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+
+# --- Trained models (large) ---
+*.keras
+*.h5
+model/saved_models/*
+experiments/*/models/
+!model/saved_models/.gitkeep
+
+# --- Runtime data ---
+uploads/*
+!uploads/.gitkeep
+*.db
+*.sqlite3
+
+# --- Secrets ---
+.env
+kaggle.json
+.streamlit/secrets.toml
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+*.zip

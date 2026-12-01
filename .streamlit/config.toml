@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#287A52"
+backgroundColor = "#F7F8F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#202923"
+font = "sans serif"
+
+[server]
+maxUploadSize = 10          # MB — matches MAX_UPLOAD_SIZE_MB in config.py
+runOnSave = false
+enableStaticServing = true   # serves static/ (bundled fonts) at app/static/ — works offline
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
